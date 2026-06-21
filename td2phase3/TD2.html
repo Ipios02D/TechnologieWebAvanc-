@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+  <head>
+    <title>TD2</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="Style2.css" />
+  </head>
+
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#catalogue">Catalogue</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1 id="accueil">Catalogue</h1>
+      <p>Recherche :</p>
+      <input id="recherche" type="search" placeholder="Nom du produit..." />
+      <section id="catalogue">
+        <article>
+          <img
+            src="https://boulanger.scene7.com/is/image/Boulanger/6925281974526_h_f_l_0?wid=388&hei=388&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha"
+            alt="Casque audio noir sans fil"
+            width="100"
+          />
+          <h3>Casque JBL Tune 770 NC Noir</h3>
+          <p class="description">
+            Casque sans fil avec réduction de bruit active et autonomie de 70
+            heures.
+          </p>
+          <p>87,78€</p>
+          <p class="promotion">En promotion</p>
+        </article>
+
+        <article>
+          <img
+            src="https://boulanger.scene7.com/is/image/Boulanger/6925281967078_h_f_l_0?wid=1354&hei=1354&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha"
+            alt="Casque audio blanc sans fil"
+            width="100"
+          />
+          <h3>Casque JBL Tune 720BT Blanc</h3>
+          <p class="description">
+            Casque sans fil pliable et autonomie de 76 heures.
+          </p>
+          <p>60,87€</p>
+          <p class="stock">En stock</p>
+        </article>
+
+        <article>
+          <img
+            src="https://boulanger.scene7.com/is/image/Boulanger/1200130015854_h_f_l_0?wid=388&hei=388&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha"
+            alt="Casque audio rose filaire"
+            width="100"
+          />
+          <h3>Casque JBL Junior 320 filaire Violet</h3>
+          <p class="description">Casque filaire pliable pour les enfants</p>
+          <p>16,99€</p>
+          <p class="rupture">En rupture</p>
+        </article>
+      </section>
+      <p id="msgVide" style="display: none">
+        Aucun produit ne correspond à votre recherche.
+      </p>
+
+      <form id="formAjout">
+        <input id="nom" type="text" placeholder="Nom de l'article" />
+        <input id="image" type="text" placeholder="Lien de l'image" />
+        <input id="description" type="text" placeholder="Description" />
+        <input id="prix" type="text" placeholder="Prix" />
+        <select id="statut">
+          <option value="stock">En stock</option>
+          <option value="promotion">En promotion</option>
+          <option value="rupture">En rupture</option>
+        </select>
+        <button type="submit">Ajouter</button>
+      </form>
+    </main>
+    <footer id="contact">
+      <h2>Contact</h2>
+      <p>tel : 01 22 33 44 55</p>
+    </footer>
+  </body>
+  <script src="td2.js"></script>
+</html>
